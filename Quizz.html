@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quizz App</title>
+    <link rel="stylesheet" href="css/quizz.css" />
+  </head>
+  <body>
+    <div id="outer">
+      <h1 align="center">Quizz</h1>
+      <div id="box">
+        <h4 id="question">1. What is html ?</h4>
+        <input
+          type="radio"
+          name="q"
+          id="optionA"
+          value="Hyper Text Markup Language"
+        />
+        <label for="optionA">Hyper Text Markup Language</label>
+        <br />
+        <input
+          type="radio"
+          name="q"
+          id="optionB"
+          value="Hyper Transfer Language"
+        />
+        <label for="optionB">Hyper Transfer Language</label>
+        <br />
+        <input
+          type="radio"
+          name="q"
+          id="optionC"
+          value="Hyper Markup Language"
+        />
+        <label for="optionC">Hyper Markup Language</label>
+        <br />
+        <input type="radio" name="q" id="optionD" value="None" />
+        <label for="optionD">None</label>
+      </div>
+      <div id="btn">
+        <input type="button" value="back" onclick="bck()" />
+        <input type="button" value="next" onclick="nxt()" />
+      </div>
+    </div>
+    <script src="js/quizz.js"></script>
+  </body>
+</html>
